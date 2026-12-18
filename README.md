@@ -1,2 +1,3 @@
 # ohv_mountain_beta
 Dirt Town Custom Map OHV Mountain - Uwharrie National Forest Beta Testing
+Many hours have been put into not only making the map,but testing basic functionality including some of the missions/tasks. However, it requires much more testing across different computer set ups, and further into the work loop cycle of missions/tasks to make sure you can complete a map of this size without it glitching or crashing. Along with any bugs/errors please also provide any additional feedback you deem valuable to the final release of the map. At this point if the final release has to be re-made on a heightmap or other major changes are needed (especially to get the map size under 64mb) we need to get it right without repeating the whole beta process over.
